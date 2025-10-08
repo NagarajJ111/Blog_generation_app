@@ -1,4 +1,4 @@
-## Blog Generation Service (LangGraph + FastAPI)
+## Blog Generation (LangGraph + FastAPI)
 
 A minimal agentic blog generation API built with FastAPI, LangChain, and LangGraph. It creates SEO-friendly blog titles and detailed Markdown content from a topic, with optional translation workflows (Hindi, French) powered by Groq's Llama 3.1 models.
 
@@ -65,12 +65,12 @@ POST `/blogs`
 Request bodies:
 ```
 {
-  "topic": "Agentic AI"
+  "topic": "Finetuning LLM"
 }
 ```
 ```
 {
-  "topic": "Agentic AI",
+  "topic": "Finetuning LLM",
   "language": "french"
 }
 ```
